@@ -1,0 +1,133 @@
+{
+  "username": "anhminhle26022006-ops",
+  "name": "Minh Anh",
+  "role": "Developer/tester/ba",
+  "location": "Ho Chi Minh City",
+  "photo": "avatar.jpg",
+  "crop": [
+    748,
+    942,
+    704
+  ],
+  "mask": "M0 110L0 89Q9 79 20 66L33 33Q41 7 66 8Q90 10 92 41L101 84L110 97V110Z",
+  "about": [
+    [
+      "Build an animated GitHub profile",
+      "today"
+    ],
+    [
+      "[Add what you’re learning]",
+      "this week"
+    ],
+    [
+      "[Add what you shipped]",
+      "last month"
+    ],
+    [
+      "Start my developer journey",
+      "2024"
+    ]
+  ],
+  "stack": [
+    "C#",
+    "Java",
+    "PHP",
+    "HTML5",
+    "SQL Server",
+    "Firebase",
+    "Node.js",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "CLINIC-MANAGEMENT-SYSTEM",
+      "url": "https://github.com/anhminhle26022006-ops/CLINIC-MANAGEMENT-SYSTEM",
+      "description": "Manage outpatient visits from registration through billing.",
+      "language": "C#",
+      "tags": [
+        "WinForms",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Fashion2hand-Mobile",
+      "url": "https://github.com/anhminhle26022006-ops/Fashion2hand-Mobile",
+      "description": "Shop for Vietnamese regional specialties on mobile.",
+      "language": "Java",
+      "tags": [
+        "Mobile",
+        "E-commerce"
+      ]
+    },
+    {
+      "name": "MUSIC-PLAYER-C-SHARP",
+      "url": "https://github.com/anhminhle26022006-ops/MUSIC-PLAYER-C-SHARP",
+      "description": "Play songs and organize playlists in a desktop music player.",
+      "language": "C#",
+      "tags": [
+        "Desktop",
+        "Data structures"
+      ]
+    },
+    {
+      "name": "SomiGrabDelivery-WEB",
+      "url": "https://github.com/anhminhle26022006-ops/SomiGrabDelivery-WEB",
+      "description": "Connect local sellers with shoppers looking for Vietnamese specialties.",
+      "language": "PHP",
+      "tags": [
+        "Web",
+        "Marketplace"
+      ]
+    }
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/anhminhle26022006-ops",
+    "LinkedIn": "https://www.linkedin.com/in/anh-l%C3%AA-minh-301b81337/",
+    "Email": "mailto:anhminhle26022006@gmail.com"
+  },
+  "themes": {
+    "light": [
+      "#FAFBFF",
+      "#D6E3F6",
+      "#203351",
+      "#526786",
+      "#E8EFFB",
+      "#B8DCFA",
+      "#F8B7D6",
+      "#739EE1",
+      "#A63976"
+    ],
+    "dark": [
+      "#121A30",
+      "#304562",
+      "#EEF5FF",
+      "#B2C4E3",
+      "#21304C",
+      "#415E8B",
+      "#7CB4E8",
+      "#DA8FBC",
+      "#FFC0E0"
+    ]
+  },
+  "portrait": {
+    "light": [
+      "#FFF0F8",
+      "#FFD2E8",
+      "#F6ACD3",
+      "#C696D2",
+      "#858BCD",
+      "#4C669E",
+      "#233559"
+    ],
+    "dark": [
+      "#344D7D",
+      "#608AC0",
+      "#95BDEB",
+      "#C5BAEF",
+      "#F4AFD4",
+      "#FFD4E9",
+      "#FFF1F8"
+    ]
+  }
+}
