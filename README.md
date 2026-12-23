@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Minh Anh · Developer/tester/ba · Ho Chi Minh City" src="profile/cards/header-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Minh Anh · Developer / Software Tester / Business Analyst · Ho Chi Minh City" src="profile/cards/header-light.svg"></picture>
 </p>
 
 <p align="center">
@@ -34,10 +34,9 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/instagram-dark.svg"><img width="23%" alt="Instagram (link pending)" src="profile/cards/instagram-light.svg"></picture>
-<a href="https://github.com/anhminhle26022006-ops"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-dark.svg"><img width="23%" alt="GitHub" src="profile/cards/github-light.svg"></picture></a>
-<a href="https://www.linkedin.com/in/anh-l%C3%AA-minh-301b81337/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkedin-dark.svg"><img width="23%" alt="LinkedIn" src="profile/cards/linkedin-light.svg"></picture></a>
-<a href="mailto:anhminhle26022006@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/email-dark.svg"><img width="23%" alt="Email" src="profile/cards/email-light.svg"></picture></a>
+<a href="https://github.com/anhminhle26022006-ops"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-dark.svg"><img width="32%" alt="GitHub" src="profile/cards/github-light.svg"></picture></a>
+<a href="https://www.linkedin.com/in/anh-l%C3%AA-minh-301b81337/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkedin-dark.svg"><img width="32%" alt="LinkedIn" src="profile/cards/linkedin-light.svg"></picture></a>
+<a href="mailto:anhminhle26022006@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/email-dark.svg"><img width="32%" alt="Email" src="profile/cards/email-light.svg"></picture></a>
 </p>
 
 <p align="center">

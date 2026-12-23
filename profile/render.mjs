@@ -74,7 +74,7 @@ for(const [mode,[bg,border,ink,muted,...q]] of Object.entries(config.themes)){
 @keyframes glow{0%,84%,100%{opacity:0}3%,12%,81%{opacity:1}8%{opacity:1;fill:${dark?'#FFFFFF':q[2]}}}
 }`
   await writeFile(`profile/cards/${id}-${mode}.svg`,`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><title>${esc(alt)}</title><style>${css}</style>${box(1,1,w-2,h-2,bg,22,`stroke="${border}" stroke-width="2"`)}${body}</svg>\n`)
-  if(!dark)rows.push({id,alt:(sample&&["stats","languages","streak"].includes(id)?"Sample data · ":"")+alt,url,width:w===1280?100:w===630?49:23})
+  if(!dark)rows.push({id,alt:(sample&&["stats","languages","streak"].includes(id)?"Sample data · ":"")+alt,url,width:w===1280?100:w===630?49:Math.floor(100/Object.keys(links).length)-1})
  }
  function icon(label,x,y,size){
   const key=label.toLowerCase().replace(/[^a-z0-9]/g,'')
@@ -98,7 +98,7 @@ for(const [mode,[bg,border,ink,muted,...q]] of Object.entries(config.themes)){
     (on?draw(x<24?(dark?q[2]:shades[5]):accent,450+x*24,'glow'):'')
  }))
  await card('header',1280,420,name+' · '+role+' · '+location,portrait+word+
- txt(433,74,'@'+username,23,muted)+txt(433,290,role,34,ink,'start',850)+
+ txt(433,74,'@'+username,23,muted)+txt(433,290,role,Math.min(34,Math.floor(1320/role.length)),ink,'start',850)+
  sq(435,326,17,q[3],930)+txt(466,344,location,25,muted,'start',990))
  await card('about',1280,96+about.length*56,'About — '+about.map(a=>a.join(' · ')).join(', '),
  title('git log --graph')+about.map(([msg,date],i)=>{

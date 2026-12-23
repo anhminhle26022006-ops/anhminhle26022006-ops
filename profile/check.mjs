@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import sharp from 'sharp'
 const readme=await readFile('README.md','utf8')
 const files=(await readdir('profile/cards')).filter(f=>f.endsWith('.svg'))
-assert.equal(files.length,32)
+assert.equal(files.length,2*(readme.match(/<picture>/g)??[]).length)
 for(const file of files){
  const svg=await readFile('profile/cards/'+file,'utf8')
  assert.ok(readme.includes('profile/cards/'+file),file)
