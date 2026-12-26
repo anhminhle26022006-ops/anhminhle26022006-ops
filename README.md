@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="GitHub activity — Commits 458, PRs 61, Issues 10, Stars 0, Repos 8" src="profile/cards/stats-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="GitHub activity — Commits 458, PRs 64, Issues 10, Stars 0, Repos 8" src="profile/cards/stats-light.svg"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Language bytes — HTML 82%, Java 13%, C# 2%, Kotlin 1%, PHP 1%, Other 1%" src="profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="539 contributions, current streak 2, longest streak 8" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="542 contributions, current streak 3, longest streak 8" src="profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
